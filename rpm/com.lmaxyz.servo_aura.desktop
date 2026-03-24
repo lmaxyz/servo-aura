@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=com.lmaxyz.servo_aura
+Exec=/usr/bin/com.lmaxyz.servo_aura
+Name=servo_aura
+Name[ru]=servo_aura
+
+[X-Application]
+OrganizationName=com.lmaxyz
+ApplicationName=servo_aura
